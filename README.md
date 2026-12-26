@@ -6,7 +6,7 @@ This page is only for downloading the Mac app.
 
 ## Download
 
-**[Download Kotoba for Mac](https://github.com/beemer2015/kotoba-download/releases/latest/download/Kotoba-for-Mac.zip)** (about 5 MB)
+**[Download Kotoba for Mac](https://github.com/beemer2015/kotoba-download/releases/latest/download/Kotoba-for-Mac.zip)** (about 6 MB)
 
 Needs macOS 26 or later. Works on Apple silicon and Intel Macs.
 
@@ -21,7 +21,13 @@ From then on, Kotoba opens like any other app.
 
 ## Update
 
-When there's a new version, download it from the same link. Quit Kotoba, drag the new one into **Applications** and choose **Replace**. Your progress is kept. macOS asks about each new version once, so repeat steps 3 and 4.
+From version 1.2 on, Kotoba tells you on its **Today** page when there's a new version. Click **Update**: it downloads, closes and opens again by itself. To look for one straight away, choose **Kotoba › Check for Updates…** in the menu bar.
+
+**Still have version 1.1.1 or older?** Those can't update themselves yet, so do it by hand this one time. Download Kotoba from the link above, quit the old one, drag the new one into **Applications** and choose **Replace**. macOS asks about it as it did the first time, so repeat steps 3 and 4.
+
+Your progress is kept either way.
+
+Once a day, Kotoba reads a small file on this page to see whether there's a newer version. Nothing about you or your progress is sent, and you can switch it off in Kotoba's Settings.
 
 ## What's inside
 
